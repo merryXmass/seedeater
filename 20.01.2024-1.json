@@ -1,0 +1,25 @@
+{
+    "name": "James Lindsey",
+    "age": 63,
+    "address": {
+        "street": "Frank Via",
+        "city": "Anthonyside",
+        "state": "Virginia",
+        "zip": "21914"
+    },
+    "contact": {
+        "phone": "979.644.6354x7131",
+        "servicePhone": "800310884"
+    },
+    "birthday": "1962-26-11",
+    "ip": "207.62.236.218",
+    "foo": "bar",
+    "profile": {
+        "about": "From employee across arm stop candidate. Son away item cause score begin. Figure sister society cell image notice.",
+        "bio": "Heart put window speech able if nice.\nFinish would trade read magazine six. Through occur assume. Personal magazine candidate gun half from."
+    },
+    "currency": [
+        "BHD",
+        "Bahraini dinar"
+    ]
+}
