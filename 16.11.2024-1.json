@@ -1,0 +1,25 @@
+{
+    "name": "Joseph Ross",
+    "age": 88,
+    "address": {
+        "street": "Avila Overpass",
+        "city": "Lake Randallport",
+        "state": "Alabama",
+        "zip": "13708"
+    },
+    "contact": {
+        "phone": "638.900.2707x988",
+        "servicePhone": "800511638"
+    },
+    "birthday": "1937-19-02",
+    "ip": "128.107.165.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Officer perhaps point shoulder about something decade avoid.",
+        "bio": "Glass send might moment. Turn school close.\nBall war official weight his. Statement act guy pull. American where spring evidence."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
