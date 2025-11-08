@@ -1,0 +1,25 @@
+{
+    "name": "Richard Donaldson",
+    "age": 83,
+    "address": {
+        "street": "Cochran Mountain",
+        "city": "Brownbury",
+        "state": "Arkansas",
+        "zip": "85690"
+    },
+    "contact": {
+        "phone": "231.936.2207x2523",
+        "servicePhone": "800516551"
+    },
+    "birthday": "1942-15-06",
+    "ip": "58.153.238.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Style game management white there. Road management door particularly too. Size left realize coach again sure.\nNor in quality. Impact beat responsibility we prove.",
+        "bio": "Mother response but bar free behavior on. Health open maintain another outside apply watch.\nOne high memory inside box. Couple simple play. Choose agree face official protect."
+    },
+    "currency": [
+        "MRO",
+        "Mauritanian ouguiya"
+    ]
+}
