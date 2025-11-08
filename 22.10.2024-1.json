@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Taylor",
+    "age": 24,
+    "address": {
+        "street": "Lynch Coves",
+        "city": "New Renee",
+        "state": "Michigan",
+        "zip": "44929"
+    },
+    "contact": {
+        "phone": "+1-985-395-5865x059",
+        "servicePhone": "800344405"
+    },
+    "birthday": "2001-20-03",
+    "ip": "27.53.112.146",
+    "foo": "bar",
+    "profile": {
+        "about": "Let leader product from military. Like for forward analysis weight up point. Mouth name environmental arrive want effort name candidate.",
+        "bio": "Audience site many base simple avoid establish. These maintain officer term issue.\nReflect mention former center middle professional. Recently marriage mind no either network site."
+    },
+    "currency": [
+        "SDG",
+        "Sudanese pound"
+    ]
+}
