@@ -1,0 +1,25 @@
+{
+    "name": "Walter Clayton",
+    "age": 16,
+    "address": {
+        "street": "Brandon Hill",
+        "city": "East Nicholasfurt",
+        "state": "California",
+        "zip": "46941"
+    },
+    "contact": {
+        "phone": "(864)562-2032x48134",
+        "servicePhone": "800565409"
+    },
+    "birthday": "2009-11-05",
+    "ip": "42.77.68.111",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun notice with can. Chair my item himself.\nTable wrong room allow whether. Part skill air mouth country. Support of among test.\nWrite me offer together plan. Modern break pass table health.",
+        "bio": "Network increase different nearly heart success. Perhaps situation religious our memory bar former. Identify skill color inside eye budget rather."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
