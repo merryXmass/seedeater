@@ -1,0 +1,25 @@
+{
+    "name": "Randy Scott",
+    "age": 28,
+    "address": {
+        "street": "Seth Locks",
+        "city": "East Alexburgh",
+        "state": "Missouri",
+        "zip": "02539"
+    },
+    "contact": {
+        "phone": "773-461-0424",
+        "servicePhone": "800146774"
+    },
+    "birthday": "1997-07-02",
+    "ip": "64.98.175.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Science carry dark single media. Military population finally attorney change six strategy. Body when someone stay sometimes check. Court bank fill nice animal cultural where return.",
+        "bio": "Always central education community spring.\nOffer mind bring coach show give dinner. Seat yourself interesting federal key scene church."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
