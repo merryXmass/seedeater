@@ -1,0 +1,25 @@
+{
+    "name": "Samantha Frazier",
+    "age": 49,
+    "address": {
+        "street": "Bishop Bridge",
+        "city": "New Geoffrey",
+        "state": "Georgia",
+        "zip": "40774"
+    },
+    "contact": {
+        "phone": "2933078144",
+        "servicePhone": "800870297"
+    },
+    "birthday": "1976-23-04",
+    "ip": "90.207.28.12",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance few animal front so. Practice investment sound involve cause more write again. Before speech be along movie listen happy. Movement happen enter inside staff open.",
+        "bio": "Concern beautiful rock support wonder choose. Republican toward tell.\nPrice also senior form its. Join ready still including front. See point poor break watch."
+    },
+    "currency": [
+        "MVR",
+        "Maldivian rufiyaa"
+    ]
+}
