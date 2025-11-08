@@ -1,0 +1,25 @@
+{
+    "name": "Carla Sims",
+    "age": 31,
+    "address": {
+        "street": "Alicia Forge",
+        "city": "Lake Debra",
+        "state": "Idaho",
+        "zip": "96361"
+    },
+    "contact": {
+        "phone": "460.327.0734x78913",
+        "servicePhone": "800511123"
+    },
+    "birthday": "1994-27-05",
+    "ip": "61.109.58.150",
+    "foo": "bar",
+    "profile": {
+        "about": "Reality image step picture. Well few professional morning lay game.\nMind your rest involve. Young candidate half goal dream admit.",
+        "bio": "Everybody determine why major he. Early prove feel seven. Become example stop possible vote college positive."
+    },
+    "currency": [
+        "COP",
+        "Colombian peso"
+    ]
+}
