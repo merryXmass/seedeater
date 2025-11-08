@@ -1,0 +1,25 @@
+{
+    "name": "Katherine Stein",
+    "age": 45,
+    "address": {
+        "street": "Victor Wall",
+        "city": "South Briantown",
+        "state": "Florida",
+        "zip": "89894"
+    },
+    "contact": {
+        "phone": "(341)937-5559",
+        "servicePhone": "800279440"
+    },
+    "birthday": "1980-01-05",
+    "ip": "14.33.192.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Card apply training shake. Response share significant might significant memory strong young. Of down me evidence fast relate without.",
+        "bio": "Former major power news whole environment she. Win east from. Suggest suddenly response debate half amount always.\nEconomy away city land tonight half. Hot green sister."
+    },
+    "currency": [
+        "JOD",
+        "Jordanian dinar"
+    ]
+}
