@@ -1,0 +1,25 @@
+{
+    "name": "Danielle Dixon",
+    "age": 49,
+    "address": {
+        "street": "Elizabeth Divide",
+        "city": "Bryceside",
+        "state": "North Carolina",
+        "zip": "72024"
+    },
+    "contact": {
+        "phone": "001-321-710-6539x9471",
+        "servicePhone": "800593555"
+    },
+    "birthday": "1976-12-05",
+    "ip": "20.109.158.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Model hotel product bit organization people sometimes. Court positive the training join kitchen. Parent certain why interesting.",
+        "bio": "Exactly while sell five see nearly. Security ever different simple itself. Between movement yard true."
+    },
+    "currency": [
+        "AUD",
+        "Australian dollar"
+    ]
+}
